@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blissfully Yours Skin Clinic — Medical Aesthetics & Advanced Skincare | Kirkland, WA</title>
+<meta name="description" content="Kirkland's 5-star medical aesthetic clinic. Advanced facials, peels, microneedling & laser treatments by Bridget Criscuolo. 148+ five-star reviews. Book today.">
+<style>
+:root{
+  --sage:#7a8b74; --sage-dark:#5c6b57; --cream:#faf7f0; --ivory:#fffdf8;
+  --gold:#c2a35d; --ink:#2e332c; --soft:#eef0e9; --line:#e3e0d4;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Avenir Next','Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Palatino,'Palatino Linotype',Georgia,serif}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+/* NAV */
+nav{position:sticky;top:0;background:rgba(255,253,248,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:100}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1100px;margin:0 auto}
+.logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.35rem;font-weight:600;letter-spacing:.04em;color:var(--sage-dark);text-decoration:none}
+.logo span{color:var(--gold);font-style:italic}
+.nav-links{display:flex;gap:26px;align-items:center;list-style:none}
+.nav-links a{text-decoration:none;color:var(--ink);font-size:.86rem;letter-spacing:.09em;text-transform:uppercase}
+.nav-links a:hover{color:var(--sage-dark)}
+.btn{display:inline-block;background:var(--sage-dark);color:#fff!important;padding:11px 26px;border-radius:40px;text-decoration:none;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;border:none;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--gold)}
+.btn.ghost{background:transparent;color:var(--sage-dark)!important;border:1.5px solid var(--sage-dark)}
+.btn.ghost:hover{background:var(--sage-dark);color:#fff!important}
+/* HERO */
+header.hero{background:linear-gradient(160deg,var(--soft) 0%,var(--ivory) 55%,#f4efe2 100%);padding:90px 0 70px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;color:var(--gold);font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:500;line-height:1.08;margin-bottom:22px}
+.hero h1 em{color:var(--sage-dark)}
+.hero p.lead{font-size:1.08rem;color:#55604f;max-width:46ch;margin-bottom:32px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.stars{color:var(--gold);letter-spacing:3px;font-size:1.05rem}
+.proof{margin-top:34px;display:flex;gap:14px;align-items:center;font-size:.9rem;color:#6a7364}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;display:block;border-radius:200px 200px 24px 24px;box-shadow:0 30px 60px -25px rgba(92,107,87,.45)}
+.badge-float{position:absolute;bottom:-18px;left:-18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 20px;box-shadow:0 12px 30px -12px rgba(0,0,0,.18);font-size:.85rem}
+.badge-float strong{display:block;font-size:1.25rem;color:var(--sage-dark)}
+/* SECTIONS */
+section{padding:78px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 50px}
+.sec-head h2{font-size:clamp(1.9rem,3.5vw,2.7rem);font-weight:500;margin-bottom:12px}
+.sec-head p{color:#66705f}
+/* SERVICES */
+#services{background:var(--cream)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.svc-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;transition:.25s}
+.svc-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(92,107,87,.35)}
+.svc-card h3{font-size:1.35rem;color:var(--sage-dark);margin-bottom:6px}
+.svc-card .tagline{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.svc-item{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.93rem}
+.svc-item:last-child{border-bottom:none}
+.svc-item .price{white-space:nowrap;font-weight:600;color:var(--sage-dark)}
+.svc-item .dur{display:block;font-size:.76rem;color:#98a091}
+/* GALLERY */
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.gal-tile{border-radius:16px;overflow:hidden;position:relative;aspect-ratio:4/5;background:var(--soft)}
+.gal-tile svg{width:100%;height:100%;display:block}
+.gal-tile figcaption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(46,51,44,.82));color:#fff;padding:26px 16px 14px;font-size:.85rem;letter-spacing:.04em}
+.gal-note{text-align:center;font-size:.85rem;color:#8b937f;margin-top:18px;font-style:italic}
+/* REVIEWS */
+#reviews{background:linear-gradient(180deg,var(--ivory),var(--soft))}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.rev-card{background:#fff;border-radius:18px;padding:28px;border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.rev-card blockquote{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.14rem;line-height:1.5;font-style:italic;color:#3d443a}
+.rev-who{font-size:.83rem;color:#7c8574;letter-spacing:.05em}
+.rev-who strong{color:var(--ink)}
+/* BOOKING */
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.book-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:36px;box-shadow:0 20px 50px -30px rgba(92,107,87,.4)}
+label{display:block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#6a7364;margin:16px 0 6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--ivory);font-family:inherit;font-size:.95rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sage);border-color:transparent}
+.book-side h3{font-size:1.6rem;margin-bottom:10px}
+.book-side p{color:#5d6756;margin-bottom:18px}
+.steps{list-style:none;margin:22px 0}
+.steps li{display:flex;gap:14px;margin-bottom:16px;align-items:flex-start}
+.steps .n{background:var(--sage-dark);color:#fff;min-width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-family:Georgia,serif}
+/* CONTACT */
+#contact{background:var(--ink);color:#e8ebe3}
+#contact h2,#contact h3{color:#fff}
+.con-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:34px}
+.con-grid h3{font-size:1.2rem;margin-bottom:12px;color:var(--gold)}
+.con-grid p,.con-grid a{color:#c9cfc0;font-size:.95rem;text-decoration:none;line-height:1.9}
+.con-grid a:hover{color:#fff}
+footer{background:#242822;color:#9aa392;text-align:center;padding:26px;font-size:.8rem}
+.notice{background:#fdf6e5;border:1px solid #ecd9a8;color:#7a6420;font-size:.83rem;padding:10px 16px;border-radius:10px;margin-top:14px}
+@media(max-width:840px){
+  .hero-grid,.book-grid{grid-template-columns:1fr}
+  .nav-links li:not(.keep){display:none}
+  .hero-art{max-width:420px;margin:0 auto}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="#top">Blissfully <span>Yours</span> Skin Clinic</a>
+    <ul class="nav-links">
+      <li><a href="#services">Treatments</a></li>
+      <li><a href="#gallery">Results</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="keep"><a class="btn" href="#book">Book Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Medical Aesthetics · Kirkland, WA</div>
+      <h1>Your skin, <em>blissfully</em> transformed.</h1>
+      <p class="lead">Advanced, medical-grade skincare in a private treatment oasis. From signature facials to microneedling, peels and laser therapy — every visit is tailored to your skin by aesthetician Bridget Criscuolo.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#book">Book an Appointment</a>
+        <a class="btn ghost" href="#services">Explore Treatments</a>
+      </div>
+      <div class="proof">
+        <span class="stars">★★★★★</span>
+        <span><strong>5.0</strong> · 148 verified client reviews</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <!-- Brand illustration placeholder — replace with clinic photography -->
+      <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Serene botanical illustration">
+        <defs>
+          <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#dfe5d3"/><stop offset="1" stop-color="#b9c4ab"/>
+          </linearGradient>
+        </defs>
+        <rect width="400" height="500" fill="url(#bg1)"/>
+        <circle cx="200" cy="190" r="95" fill="#faf7f0" opacity=".85"/>
+        <path d="M200 110 q40 55 0 150 q-40 -95 0 -150" fill="#7a8b74"/>
+        <path d="M200 140 q60 30 90 110 q-85 -15 -90 -110" fill="#93a289" opacity=".8"/>
+        <path d="M200 140 q-60 30 -90 110 q85 -15 90 -110" fill="#93a289" opacity=".8"/>
+        <circle cx="200" cy="285" r="8" fill="#c2a35d"/>
+        <text x="200" y="390" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#5c6b57" font-style="italic">radiant · calm · renewed</text>
+        <text x="200" y="425" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#8b937f">est. Kirkland, Washington</text>
+      </svg>
+      <div class="badge-float"><strong>148</strong> five-star reviews on Booksy</div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">The Treatment Menu</div>
+      <h2>Clinical results. Spa-level calm.</h2>
+      <p>Over 50 advanced treatments, each performed with medical-grade technology and a personal touch.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <h3>Signature Facials</h3>
+        <div class="tagline">Glow, hydration & renewal</div>
+        <div class="svc-item"><span>Blissfully Yours Signature Facial<span class="dur">1h 15min</span></span><span class="price">$160</span></div>
+        <div class="svc-item"><span>Hydro Glow Infusion Facial<span class="dur">1h 15min</span></span><span class="price">$180</span></div>
+        <div class="svc-item"><span>DiamondTome Microdermabrasion<span class="dur">1h 15min</span></span><span class="price">$160</span></div>
+        <div class="svc-item"><span>Dermaplane Pro Facial<span class="dur">1h 15min</span></span><span class="price">$160</span></div>
+        <div class="svc-item"><span>Oxygen Infusion Facial<span class="dur">1h 15min</span></span><span class="price">$175</span></div>
+        <div class="svc-item"><span>The MANdatory Facial (for men)<span class="dur">1h 15min</span></span><span class="price">$160</span></div>
+        <div class="svc-item"><span>Teen Dream Facial<span class="dur">1h</span></span><span class="price">$160</span></div>
+      </div>
+      <div class="svc-card">
+        <h3>Advanced Technology</h3>
+        <div class="tagline">Correct, lift & resurface</div>
+        <div class="svc-item"><span>Clear + Brilliant, Face & Neck<span class="dur">1h</span></span><span class="price">$400</span></div>
+        <div class="svc-item"><span>FotoFacial, Full Face<span class="dur">1h</span></span><span class="price">$399</span></div>
+        <div class="svc-item"><span>Microneedling + Growth Factor<span class="dur">1h 15min</span></span><span class="price">$375</span></div>
+        <div class="svc-item"><span>Nano Infusion Therapy<span class="dur">1h 15min</span></span><span class="price">$200</span></div>
+        <div class="svc-item"><span>Micro-current Lift & Tone Sculpting<span class="dur">1h 15min</span></span><span class="price">$160</span></div>
+        <div class="svc-item"><span>FaceLITE Red LED Anti-Aging<span class="dur">1h 15min</span></span><span class="price">$175</span></div>
+        <div class="svc-item"><span>Blue LED Acne Facial<span class="dur">1h 30min</span></span><span class="price">$175</span></div>
+      </div>
+      <div class="svc-card">
+        <h3>Peels & Consultations</h3>
+        <div class="tagline">Deep renewal, expertly guided</div>
+        <div class="svc-item"><span>The Perfect Derma Peel<span class="dur">45min</span></span><span class="price">$400</span></div>
+        <div class="svc-item"><span>Obagi Blue Peel / TCA Deep Peel<span class="dur">30min</span></span><span class="price">$500</span></div>
+        <div class="svc-item"><span>SkinMedica Illuminize / Vitalize<span class="dur">45min</span></span><span class="price">$250</span></div>
+        <div class="svc-item"><span>Environ Peel<span class="dur">45min</span></span><span class="price">$150</span></div>
+        <div class="svc-item"><span>Hair Microneedling w/ AnteAGE MD<span class="dur">1h 30min</span></span><span class="price">$400</span></div>
+        <div class="svc-item"><span>Skin Consultation<span class="dur">45min</span></span><span class="price">$75</span></div>
+        <div class="svc-item"><span>Medical Director Sign-Off<span class="dur">15min</span></span><span class="price">Free</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">The Experience</div>
+      <h2>An oasis of tranquility</h2>
+      <p>"Bridget has created an oasis of tranquility in her treatment space." — Julie A., client</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal-tile">
+        <svg viewBox="0 0 240 300"><rect width="240" height="300" fill="#dfe5d3"/><circle cx="120" cy="120" r="62" fill="#faf7f0"/><path d="M120 70 q28 38 0 105 q-28 -67 0 -105" fill="#7a8b74"/><text x="120" y="250" text-anchor="middle" font-family="Georgia" font-size="13" fill="#5c6b57" font-style="italic">Treatment room photo</text></svg>
+        <figcaption>The private treatment suite</figcaption>
+      </figure>
+      <figure class="gal-tile">
+        <svg viewBox="0 0 240 300"><rect width="240" height="300" fill="#e9e3d0"/><circle cx="120" cy="115" r="58" fill="#fff" opacity=".8"/><circle cx="120" cy="115" r="38" fill="#c2a35d" opacity=".5"/><text x="120" y="250" text-anchor="middle" font-family="Georgia" font-size="13" fill="#5c6b57" font-style="italic">Glow facial results photo</text></svg>
+        <figcaption>Hydro Glow Infusion results</figcaption>
+      </figure>
+      <figure class="gal-tile">
+        <svg viewBox="0 0 240 300"><rect width="240" height="300" fill="#d4dcc7"/><path d="M60 200 q60 -110 120 0" stroke="#5c6b57" stroke-width="3" fill="none"/><circle cx="120" cy="130" r="16" fill="#c2a35d"/><text x="120" y="250" text-anchor="middle" font-family="Georgia" font-size="13" fill="#5c6b57" font-style="italic">Microneedling before/after</text></svg>
+        <figcaption>Microneedling, 3 sessions</figcaption>
+      </figure>
+      <figure class="gal-tile">
+        <svg viewBox="0 0 240 300"><rect width="240" height="300" fill="#efeadb"/><rect x="60" y="80" width="120" height="90" rx="12" fill="#93a289"/><circle cx="120" cy="125" r="22" fill="#faf7f0"/><text x="120" y="250" text-anchor="middle" font-family="Georgia" font-size="13" fill="#5c6b57" font-style="italic">Product shelf photo</text></svg>
+        <figcaption>Environ, Obagi & SkinMedica lines</figcaption>
+      </figure>
+    </div>
+    <p class="gal-note">Gallery tiles are styled placeholders — final site drops in the clinic's real photography from Booksy & socials.</p>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Client Love</div>
+      <h2>5.0 stars. 148 reviews. Zero exceptions.</h2>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card">
+        <span class="stars">★★★★★</span>
+        <blockquote>"I have never once gotten a bad service!! She is amazing!!!"</blockquote>
+        <div class="rev-who"><strong>Lynn S.</strong> · Verified Booksy client</div>
+      </div>
+      <div class="rev-card">
+        <span class="stars">★★★★★</span>
+        <blockquote>"Bridget has created an oasis of tranquility in her treatment space."</blockquote>
+        <div class="rev-who"><strong>Julie A.</strong> · Verified Booksy client</div>
+      </div>
+      <div class="rev-card">
+        <span class="stars">★★★★★</span>
+        <blockquote>"I even moved to Whidbey and still spend 2+ hours driving to get to my facial!"</blockquote>
+        <div class="rev-who"><strong>Lynn S.</strong> · Verified Booksy client</div>
+      </div>
+      <div class="rev-card">
+        <span class="stars">★★★★★</span>
+        <blockquote>"This process was so easy and PAINLESS — seriously, she has the best numbing cream and is an expert in general."</blockquote>
+        <div class="rev-who"><strong>Lauren K.</strong> · Verified Booksy client</div>
+      </div>
+      <div class="rev-card">
+        <span class="stars">★★★★★</span>
+        <blockquote>"Incredible care as always. Very professional. A real value!"</blockquote>
+        <div class="rev-who"><strong>Clarke O.</strong> · Verified Booksy client</div>
+      </div>
+      <div class="rev-card">
+        <span class="stars">★★★★★</span>
+        <blockquote>"She was very professional, friendly and knowledgeable."</blockquote>
+        <div class="rev-who"><strong>Shuvi P.</strong> · Verified Booksy client</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Reserve Your Visit</div>
+      <h2>Book your appointment</h2>
+      <p>Choose instant online booking, or send a request and we'll confirm your time within one business day.</p>
+    </div>
+    <div class="book-grid">
+      <div class="book-side">
+        <h3 class="serif">How booking works</h3>
+        <ul class="steps">
+          <li><span class="n">1</span><span><strong>Pick your treatment</strong> — not sure? Start with the $75 consultation and Bridget will map your skin plan.</span></li>
+          <li><span class="n">2</span><span><strong>Choose your time</strong> — book instantly online, or request a time with the form.</span></li>
+          <li><span class="n">3</span><span><strong>Arrive & unwind</strong> — your treatment suite, products and plan will be ready for you.</span></li>
+        </ul>
+        <a class="btn" href="https://booksy.com/en-us/713022_blissfully-yours-skin-clinic_aesthetic-medicine_39199_kirkland" target="_blank" rel="noopener">Book Instantly on Booksy →</a>
+        <div class="notice">New clients: a brief intake form is completed at your first visit. Advanced treatments include a complimentary medical-director sign-off.</div>
+      </div>
+      <form class="book-card" onsubmit="sendBooking(event)">
+        <h3 class="serif" style="font-size:1.4rem">Request an appointment</h3>
+        <label for="b-name">Your name</label>
+        <input id="b-name" required placeholder="Full name">
+        <label for="b-phone">Phone or email</label>
+        <input id="b-phone" required placeholder="(425) 555-0100 or you@email.com">
+        <label for="b-svc">Treatment</label>
+        <select id="b-svc">
+          <option>Signature Facial — $160</option>
+          <option>Hydro Glow Infusion Facial — $180</option>
+          <option>DiamondTome Microdermabrasion — $160</option>
+          <option>Microneedling + Growth Factor — $375</option>
+          <option>Clear + Brilliant — $400</option>
+          <option>Chemical Peel (ask which)</option>
+          <option>Consultation — $75</option>
+          <option>Something else / not sure</option>
+        </select>
+        <label for="b-date">Preferred date & time</label>
+        <input id="b-date" placeholder="e.g. Friday afternoon, July 18">
+        <label for="b-notes">Notes (skin goals, first visit, etc.)</label>
+        <textarea id="b-notes" rows="3" placeholder="Tell us a little about your skin…"></textarea>
+        <div style="margin-top:22px"><button class="btn" style="width:100%">Send Booking Request</button></div>
+        <p id="b-msg" style="display:none;margin-top:12px;color:var(--sage-dark);font-size:.9rem">✓ Opening your email app with the request pre-filled…</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" style="color:var(--gold)">Visit Us</div>
+      <h2>Contact & location</h2>
+    </div>
+    <div class="con-grid">
+      <div>
+        <h3>Clinic</h3>
+        <p>Blissfully Yours Skin Clinic<br>12715 72nd Ave NE, Suite A<br>Kirkland, WA 98034</p>
+        <p><a href="https://maps.google.com/?q=12715+72nd+Ave+NE+Suite+A+Kirkland+WA+98034" target="_blank" rel="noopener">Get directions →</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>By appointment<br>Book online anytime — the live calendar always shows current availability.</p>
+      </div>
+      <div>
+        <h3>Book & Connect</h3>
+        <p><a href="https://booksy.com/en-us/713022_blissfully-yours-skin-clinic_aesthetic-medicine_39199_kirkland" target="_blank" rel="noopener">Booksy — book online</a><br>
+        <a href="#book">Request form</a><br>
+        Phone & email added at launch</p>
+      </div>
+      <div>
+        <h3>Good to know</h3>
+        <p>Free parking on site<br>Medical director oversight<br>Environ · Obagi · SkinMedica</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Blissfully Yours Skin Clinic · Kirkland, WA · Website concept by Jake — built to convert Booksy traffic into loyal clients
+</footer>
+
+<script>
+function sendBooking(e){
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value;
+  const body=encodeURIComponent(
+    `New appointment request%0A%0AName: ${v('b-name')}%0AContact: ${v('b-phone')}%0ATreatment: ${v('b-svc')}%0APreferred time: ${v('b-date')}%0ANotes: ${v('b-notes')}`
+  ).replace(/%250A/g,'%0A');
+  document.getElementById('b-msg').style.display='block';
+  window.location.href=`mailto:hello@blissfullyyoursskin.com?subject=Appointment Request — ${encodeURIComponent(v('b-name'))}&body=${body}`;
+}
+</script>
+</body>
+</html>

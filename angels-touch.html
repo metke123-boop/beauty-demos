@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angels Touch — Russian Manicure Specialist | Bellevue, WA</title>
+<meta name="description" content="Bellevue's 5-star Russian manicure & pedicure studio by Angelina Proshikyan. Ultra-clean cuticle work, gel extensions & nail art. Book online today.">
+<style>
+:root{
+  --lav:#9d8cc2; --lav-deep:#6f5b9e; --mist:#f3f0fa; --white:#fdfcff;
+  --gold:#c9ab6f; --ink:#2f2a3d; --line:#e6e1f2; --soft:#eae5f5;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat','Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--white);line-height:1.65;font-size:15.5px}
+h1,h2,h3{font-family:'Cormorant Garamond',Garamond,Georgia,serif;font-weight:600}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:rgba(253,252,255,.95);backdrop-filter:blur(9px);z-index:100;border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1080px;margin:0 auto}
+.logo{font-family:Georgia,serif;font-size:1.3rem;color:var(--lav-deep);text-decoration:none;font-weight:600}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:26px;align-items:center;list-style:none}
+.nav-links a{text-decoration:none;color:var(--ink);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.nav-links a:hover{color:var(--lav-deep)}
+.btn{display:inline-block;background:var(--lav-deep);color:#fff!important;padding:12px 30px;border-radius:6px;text-decoration:none;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;border:none;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--gold)}
+.btn.ghost{background:transparent;color:var(--lav-deep)!important;border:1.5px solid var(--lav-deep)}
+.btn.ghost:hover{background:var(--lav-deep);color:#fff!important}
+/* HERO */
+header.hero{background:linear-gradient(150deg,var(--mist) 0%,var(--white) 50%,#f0eaf9 100%);padding:88px 0 72px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.overline{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(2.4rem,5.2vw,3.9rem);line-height:1.07;margin-bottom:20px}
+.hero h1 em{color:var(--lav-deep)}
+.hero p.lead{color:#5a5470;max-width:46ch;margin-bottom:32px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.stars{color:var(--gold);letter-spacing:3px}
+.proof{margin-top:32px;font-size:.88rem;color:#7a7292}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;display:block;border-radius:180px 180px 20px 20px;box-shadow:0 32px 65px -28px rgba(111,91,158,.5)}
+.badge-float{position:absolute;top:22px;right:-10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 18px;box-shadow:0 14px 32px -14px rgba(47,42,61,.25);font-size:.8rem;font-weight:600}
+.badge-float strong{display:block;font-size:1.2rem;color:var(--lav-deep)}
+section{padding:78px 0}
+.sec-head{text-align:center;max-width:620px;margin:0 auto 50px}
+.sec-head h2{font-size:clamp(1.9rem,3.5vw,2.7rem);margin-bottom:12px}
+.sec-head p{color:#6f6889}
+/* WHY */
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.why-card{background:var(--mist);border-radius:16px;padding:30px;text-align:center}
+.why-card .ico{width:52px;height:52px;margin:0 auto 14px;border-radius:50%;background:var(--lav-deep);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+.why-card h3{font-size:1.25rem;margin-bottom:8px}
+.why-card p{font-size:.88rem;color:#6f6889}
+/* SERVICES */
+#services{background:var(--mist)}
+.svc-table{max-width:760px;margin:0 auto;background:#fff;border-radius:18px;border:1px solid var(--line);overflow:hidden}
+.svc-row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 30px;border-bottom:1px solid var(--line)}
+.svc-row:last-child{border-bottom:none}
+.svc-row:hover{background:var(--mist)}
+.svc-row .nm{font-weight:600}
+.svc-row .nm small{display:block;font-weight:400;color:#8a82a3;font-size:.8rem}
+.svc-row .pr{font-family:Georgia,serif;font-size:1.1rem;color:var(--lav-deep);white-space:nowrap}
+.svc-row.hdr{background:var(--lav-deep);color:#fff;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;padding:13px 30px}
+/* GALLERY */
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.gal-tile{border-radius:16px;overflow:hidden;position:relative;aspect-ratio:4/5}
+.gal-tile svg{width:100%;height:100%;display:block}
+.gal-tile figcaption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(47,42,61,.85));color:#fff;padding:26px 15px 13px;font-size:.82rem;font-weight:600}
+.gal-note{text-align:center;font-size:.84rem;color:#8a82a3;margin-top:16px;font-style:italic}
+/* REVIEWS */
+#reviews{background:linear-gradient(180deg,var(--white),var(--mist))}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.rev-card{background:#fff;border-radius:16px;padding:28px;border:1px solid var(--line)}
+.rev-card blockquote{font-family:Georgia,serif;font-style:italic;font-size:1.1rem;line-height:1.55;margin:12px 0;color:#453e59}
+.rev-who{font-size:.8rem;letter-spacing:.08em;color:#8a82a3;font-weight:600;text-transform:uppercase}
+/* BOOK */
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.book-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:38px;box-shadow:0 26px 55px -32px rgba(111,91,158,.5)}
+label{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#8a82a3;font-weight:700;margin:16px 0 6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--mist);font-family:inherit;font-size:.93rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--lav);border-color:transparent}
+.steps{list-style:none;margin:24px 0}
+.steps li{display:flex;gap:14px;margin-bottom:16px;font-size:.93rem}
+.steps .n{background:var(--gold);color:#fff;min-width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem}
+/* CONTACT */
+#contact{background:var(--ink);color:#e9e5f4}
+#contact h2{color:#fff}
+.con-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px}
+.con-grid h3{color:var(--gold);font-size:1.2rem;margin-bottom:10px}
+.con-grid p,.con-grid a{color:#c6bede;font-size:.93rem;line-height:1.95;text-decoration:none}
+.con-grid a:hover{color:#fff}
+footer{background:#262133;color:#9d94b8;text-align:center;padding:26px;font-size:.78rem}
+@media(max-width:840px){
+  .hero-grid,.book-grid{grid-template-columns:1fr}
+  .nav-links li:not(.keep){display:none}
+  .hero-art{max-width:400px;margin:0 auto}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="#top">Angels <span>Touch</span></a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="keep"><a class="btn" href="#book">Book Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="overline">Russian Manicure Specialist · Bellevue</div>
+      <h1>Clean lines. <em>Heavenly</em> nails.</h1>
+      <p class="lead">Angels Touch is Angelina Proshikyan's Bellevue studio for the Russian manicure — the ultra-precise dry technique that leaves cuticles invisible and gel flawless for weeks.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#book">Book an Appointment</a>
+        <a class="btn ghost" href="#services">View Services</a>
+      </div>
+      <div class="proof"><span class="stars">★★★★★</span> <strong>5.0</strong> · 41 verified reviews · "Best Russian manicure I've ever had 🥰" — Sarah</div>
+    </div>
+    <div class="hero-art">
+      <!-- Brand illustration placeholder — replace with Angelina's studio photography -->
+      <svg viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Elegant angelic nail illustration">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9d0ec"/><stop offset="1" stop-color="#b3a3d6"/></linearGradient></defs>
+        <rect width="400" height="480" fill="url(#lg)"/>
+        <path d="M200 90 q55 40 30 110 q-20 -18 -30 -45 q-10 27 -30 45 q-25 -70 30 -110" fill="#fdfcff" opacity=".92"/>
+        <ellipse cx="200" cy="270" rx="46" ry="66" fill="#fdfcff"/>
+        <ellipse cx="200" cy="236" rx="32" ry="40" fill="#9d8cc2"/>
+        <ellipse cx="190" cy="224" rx="8" ry="13" fill="#fff" opacity=".7"/>
+        <circle cx="200" cy="380" r="5" fill="#c9ab6f"/>
+        <text x="200" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#4d4168">a touch above</text>
+        <text x="200" y="446" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#6f5b9e" letter-spacing="3">BEL-RED · BELLEVUE, WA</text>
+      </svg>
+      <div class="badge-float"><strong>5.0 ★</strong>41 reviews</div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Why clients don't go anywhere else</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><div class="ico">✦</div><h3>True Russian technique</h3><p>Dry, e-file precision work — no soaking, no guesswork, immaculate cuticle area every visit.</p></div>
+      <div class="why-card"><div class="ico">♡</div><h3>Gentle & unhurried</h3><p>"Such a sweet person & so timely" — appointments built around care, not volume.</p></div>
+      <div class="why-card"><div class="ico">✧</div><h3>Wear that lasts</h3><p>Meticulous prep means gel that stays perfect for 3–4 weeks, growth and all.</p></div>
+      <div class="why-card"><div class="ico">✿</div><h3>Custom color & art</h3><p>French, chrome, cat-eye and hand designs — "she worked with me to create the perfect colors!"</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Services & Pricing</h2>
+      <p>Straightforward pricing. Every service begins with precision Russian prep.</p>
+    </div>
+    <div class="svc-table">
+      <div class="svc-row hdr"><span>Manicure</span><span></span></div>
+      <div class="svc-row"><span class="nm">Russian manicure with gel coating<small>1h 15min — the signature service</small></span><span class="pr">$90</span></div>
+      <div class="svc-row"><span class="nm">Russian manicure without coating<small>45min</small></span><span class="pr">$50</span></div>
+      <div class="svc-row hdr"><span>Pedicure</span><span></span></div>
+      <div class="svc-row"><span class="nm">Russian pedicure with coating<small>1h 20min</small></span><span class="pr">$100</span></div>
+      <div class="svc-row"><span class="nm">Russian pedicure without coating<small>1h</small></span><span class="pr">$80</span></div>
+      <div class="svc-row hdr"><span>Extensions & Art</span><span></span></div>
+      <div class="svc-row"><span class="nm">Gel extensions<small>1h 45min</small></span><span class="pr">from $120</span></div>
+      <div class="svc-row"><span class="nm">French · Chrome · Cat-eye<small>30min add-on</small></span><span class="pr">from $15</span></div>
+      <div class="svc-row"><span class="nm">Custom designs<small>30min add-on</small></span><span class="pr">from $20</span></div>
+      <div class="svc-row"><span class="nm">Long nails add-on</span><span class="pr">$20</span></div>
+      <div class="svc-row hdr"><span>Care & Repair</span><span></span></div>
+      <div class="svc-row"><span class="nm">Nail reconstruction<small>15min</small></span><span class="pr">$20</span></div>
+      <div class="svc-row"><span class="nm">Nail fix<small>30min</small></span><span class="pr">from $5</span></div>
+      <div class="svc-row"><span class="nm">Removal of previous product<small>10min</small></span><span class="pr">$10</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>The work speaks softly</h2>
+      <p>"They look so clean, I love them!" — Mae Ann</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal-tile"><svg viewBox="0 0 230 288"><rect width="230" height="288" fill="#d9d0ec"/><ellipse cx="115" cy="120" rx="38" ry="55" fill="#fdfcff"/><ellipse cx="115" cy="92" rx="26" ry="32" fill="#9d8cc2"/><text x="115" y="245" text-anchor="middle" font-family="Georgia" font-size="12" font-style="italic" fill="#6f5b9e">Client photo</text></svg><figcaption>Lavender gel, signature mani</figcaption></figure>
+      <figure class="gal-tile"><svg viewBox="0 0 230 288"><rect width="230" height="288" fill="#cfc3e6"/><ellipse cx="115" cy="120" rx="38" ry="55" fill="#fdfcff"/><path d="M93 84 a26 32 0 0 1 44 0" fill="none" stroke="#c9ab6f" stroke-width="6"/><text x="115" y="245" text-anchor="middle" font-family="Georgia" font-size="12" font-style="italic" fill="#6f5b9e">Client photo</text></svg><figcaption>Gold french tips</figcaption></figure>
+      <figure class="gal-tile"><svg viewBox="0 0 230 288"><rect width="230" height="288" fill="#e2dbf1"/><ellipse cx="115" cy="120" rx="38" ry="55" fill="#fdfcff"/><path d="M89 92 q26 -22 52 0 q-26 24 -52 0" fill="#6f5b9e" opacity=".85"/><ellipse cx="108" cy="88" rx="6" ry="9" fill="#fff" opacity=".8"/><text x="115" y="245" text-anchor="middle" font-family="Georgia" font-size="12" font-style="italic" fill="#6f5b9e">Client photo</text></svg><figcaption>Cat-eye deep violet</figcaption></figure>
+      <figure class="gal-tile"><svg viewBox="0 0 230 288"><rect width="230" height="288" fill="#d5cbe9"/><ellipse cx="115" cy="120" rx="38" ry="55" fill="#e8e2f4"/><ellipse cx="103" cy="100" rx="9" ry="14" fill="#fff" opacity=".9"/><text x="115" y="245" text-anchor="middle" font-family="Georgia" font-size="12" font-style="italic" fill="#6f5b9e">Client photo</text></svg><figcaption>Glazed chrome pearl</figcaption></figure>
+    </div>
+    <p class="gal-note">Placeholder tiles — final site features Angelina's real client photos from Booksy & Instagram @at_nails_and_skincare.</p>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>41 reviews. All five stars.</h2>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Best Russian manicure I've ever had 🥰"</blockquote><div class="rev-who">Sarah</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Angelina does such a great job. They look so clean, I love them!"</blockquote><div class="rev-who">Mae Ann</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Incredible, such a sweet person & was so timely. Couldn't have had a better experience."</blockquote><div class="rev-who">Baylee</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"I love the work she does every time! My nails are always so clean and beautiful!"</blockquote><div class="rev-who">Carly</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"So cute and she worked with me to create the perfect colors!!"</blockquote><div class="rev-who">Cara</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Such an amazing experience. I am coming back for sure."</blockquote><div class="rev-who">Tiffany</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" style="background:var(--mist)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Book your appointment</h2>
+      <p>Reserve instantly on Booksy, or send a request and Angelina will confirm personally.</p>
+    </div>
+    <div class="book-grid">
+      <div>
+        <ul class="steps">
+          <li><span class="n">1</span><span><strong>Choose your service</strong> — new to Russian manicures? Start with the signature gel manicure.</span></li>
+          <li><span class="n">2</span><span><strong>Pick a time</strong> — the live calendar shows exact availability.</span></li>
+          <li><span class="n">3</span><span><strong>Relax</strong> — free parking at the Bel-Red studio, and nails that stay perfect for weeks.</span></li>
+        </ul>
+        <a class="btn" href="https://booksy.com/en-us/1330047_angels-touch_nail-salon_39186_bellevue" target="_blank" rel="noopener">Book Instantly on Booksy →</a>
+        <p style="margin-top:16px;font-size:.88rem;color:#7a7292">Wearing product from another salon? Add removal ($10) so your slot has enough time.</p>
+      </div>
+      <form class="book-card" onsubmit="sendBooking(event)">
+        <h3 style="font-size:1.35rem;color:var(--lav-deep)">Request an appointment</h3>
+        <label for="b-name">Your name</label>
+        <input id="b-name" required placeholder="Full name">
+        <label for="b-phone">Phone or email</label>
+        <input id="b-phone" required placeholder="(425) 555-0100 or you@email.com">
+        <label for="b-svc">Service</label>
+        <select id="b-svc">
+          <option>Russian manicure with gel — $90</option>
+          <option>Russian manicure, no coating — $50</option>
+          <option>Russian pedicure with coating — $100</option>
+          <option>Gel extensions — from $120</option>
+          <option>Mani + pedi combo</option>
+          <option>Add design / chrome / french</option>
+          <option>Not sure — help me choose</option>
+        </select>
+        <label for="b-date">Preferred date & time</label>
+        <input id="b-date" placeholder="e.g. Thursday evening, July 16">
+        <label for="b-notes">Notes</label>
+        <textarea id="b-notes" rows="3" placeholder="Current product on nails? Color ideas?"></textarea>
+        <div style="margin-top:22px"><button class="btn" style="width:100%">Send Booking Request</button></div>
+        <p id="b-msg" style="display:none;margin-top:12px;color:var(--lav-deep);font-size:.88rem;font-weight:600">✓ Opening your email app with the request pre-filled…</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Visit the studio</h2>
+    </div>
+    <div class="con-grid">
+      <div>
+        <h3>Studio</h3>
+        <p>Angels Touch<br>12721 Bel-Red Rd #240-7<br>Bellevue, WA 98005</p>
+        <p><a href="https://maps.google.com/?q=12721+Bel-Red+Rd+240-7+Bellevue+WA+98005" target="_blank" rel="noopener">Get directions →</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>By appointment<br>Real-time availability on the booking calendar</p>
+      </div>
+      <div>
+        <h3>Book & Connect</h3>
+        <p><a href="https://booksy.com/en-us/1330047_angels-touch_nail-salon_39186_bellevue" target="_blank" rel="noopener">Booksy — book online</a><br>
+        <a href="https://www.instagram.com/at_nails_and_skincare/" target="_blank" rel="noopener">Instagram @at_nails_and_skincare</a><br>
+        <a href="#book">Request form</a></p>
+      </div>
+      <div>
+        <h3>Good to know</h3>
+        <p>Free parking on site<br>Sterilized instruments, every guest<br>Cards accepted</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Angels Touch · Bellevue, WA · Website concept by Jake</footer>
+
+<script>
+function sendBooking(e){
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value;
+  const body=`New appointment request%0A%0AName: ${encodeURIComponent(v('b-name'))}%0AContact: ${encodeURIComponent(v('b-phone'))}%0AService: ${encodeURIComponent(v('b-svc'))}%0APreferred time: ${encodeURIComponent(v('b-date'))}%0ANotes: ${encodeURIComponent(v('b-notes'))}`;
+  document.getElementById('b-msg').style.display='block';
+  window.location.href=`mailto:hello@angelstouchbellevue.com?subject=Appointment Request — ${encodeURIComponent(v('b-name'))}&body=${body}`;
+}
+</script>
+</body>
+</html>

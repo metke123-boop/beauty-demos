@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nail Art by Anna — Custom Nail Art & Gel Nails | West Seattle</title>
+<meta name="description" content="West Seattle's 5-star nail artist. Custom nail art, hybrid gel, Gel-X, acrylics & luxury pedicures by Anna Nguyen. 97+ five-star reviews. Book online.">
+<style>
+:root{
+  --pink:#e8637c; --pink-deep:#c8425e; --blush:#fdeef0; --cream:#fff9f5;
+  --coral:#f4a88a; --ink:#3a2530; --lav:#b78bc9; --mint:#8fcbb6; --line:#f3dade;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito','Avenir Next','Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+h1,h2,h3{font-family:'Fraunces',Georgia,'Times New Roman',serif}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:rgba(255,249,245,.96);backdrop-filter:blur(8px);z-index:100;border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1100px;margin:0 auto}
+.logo{font-family:Georgia,serif;font-size:1.3rem;font-weight:700;color:var(--pink-deep);text-decoration:none}
+.logo .dot{color:var(--coral)}
+.nav-links{display:flex;gap:24px;align-items:center;list-style:none}
+.nav-links a{text-decoration:none;color:var(--ink);font-size:.88rem;font-weight:700}
+.nav-links a:hover{color:var(--pink)}
+.btn{display:inline-block;background:var(--pink);color:#fff!important;padding:12px 28px;border-radius:40px;text-decoration:none;font-weight:800;font-size:.9rem;border:none;cursor:pointer;transition:.25s;box-shadow:0 8px 20px -8px rgba(200,66,94,.5)}
+.btn:hover{background:var(--pink-deep);transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--pink-deep)!important;border:2px solid var(--pink);box-shadow:none}
+.btn.ghost:hover{background:var(--blush)}
+/* HERO */
+header.hero{background:radial-gradient(circle at 85% 15%,#fbe3d8 0,transparent 45%),radial-gradient(circle at 10% 90%,#f9dde3 0,transparent 50%),var(--cream);padding:80px 0 70px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.kicker{display:inline-block;background:var(--blush);color:var(--pink-deep);border:1.5px solid var(--pink);font-weight:800;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;padding:7px 16px;border-radius:30px;margin-bottom:20px}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4rem);line-height:1.05;margin-bottom:20px}
+.hero h1 .art{color:var(--pink);font-style:italic}
+.hero p.lead{font-size:1.1rem;color:#6d4f5c;max-width:44ch;margin-bottom:30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.stars{color:#f5b301;letter-spacing:2px}
+.proof{margin-top:30px;font-size:.92rem;color:#8a6b78}
+.hero-art svg{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 30px 60px -25px rgba(200,66,94,.4)}
+/* MARQUEE STRIP */
+.strip{background:var(--pink-deep);color:#fff;padding:12px 0;font-weight:800;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;text-align:center}
+section{padding:76px 0}
+.sec-head{text-align:center;max-width:620px;margin:0 auto 48px}
+.sec-head h2{font-size:clamp(1.9rem,3.5vw,2.6rem);margin-bottom:12px}
+.sec-head p{color:#7d5f6c}
+/* SERVICES */
+#services{background:var(--blush)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.svc-card{background:#fff;border-radius:22px;padding:28px;border:1.5px solid var(--line);transition:.25s;position:relative}
+.svc-card:hover{transform:translateY(-5px) rotate(-.4deg);box-shadow:0 20px 45px -18px rgba(200,66,94,.35)}
+.svc-card .emoji{font-size:1.7rem}
+.svc-card h3{font-size:1.3rem;color:var(--pink-deep);margin:8px 0 14px}
+.svc-item{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:2px dotted var(--line);font-size:.93rem}
+.svc-item:last-child{border-bottom:none}
+.svc-item .price{white-space:nowrap;font-weight:800;color:var(--pink)}
+.popular{position:absolute;top:-13px;right:18px;background:var(--mint);color:#1e4d3c;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:20px}
+/* GALLERY */
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.gal-tile{border-radius:20px;overflow:hidden;position:relative;aspect-ratio:1}
+.gal-tile svg{width:100%;height:100%;display:block}
+.gal-tile figcaption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(58,37,48,.85));color:#fff;padding:24px 14px 12px;font-size:.83rem;font-weight:700}
+.gal-note{text-align:center;font-size:.85rem;color:#a3808f;margin-top:16px;font-style:italic}
+/* REVIEWS */
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.rev-card{background:#fff;border-radius:22px;padding:26px;border:1.5px solid var(--line)}
+.rev-card blockquote{font-family:Georgia,serif;font-size:1.12rem;font-style:italic;line-height:1.5;margin:10px 0 12px;color:#54394a}
+.rev-who{font-size:.85rem;color:#a3808f;font-weight:700}
+/* BOOKING */
+#book{background:linear-gradient(180deg,var(--cream),var(--blush))}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}
+.book-card{background:#fff;border-radius:24px;padding:34px;border:1.5px solid var(--line);box-shadow:0 24px 55px -30px rgba(200,66,94,.45)}
+label{display:block;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#a3808f;font-weight:800;margin:15px 0 6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);font-family:inherit;font-size:.95rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--pink);border-color:transparent}
+.steps{list-style:none;margin:20px 0}
+.steps li{display:flex;gap:14px;margin-bottom:15px}
+.steps .n{background:var(--pink);color:#fff;min-width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem}
+.perk{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.perk span{background:#fff;border:1.5px solid var(--line);padding:7px 14px;border-radius:30px;font-size:.8rem;font-weight:700;color:#8a6b78}
+/* CONTACT */
+#contact{background:var(--ink);color:#f4dfe6}
+#contact h2{color:#fff}
+.con-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px}
+.con-grid h3{color:var(--coral);font-size:1.15rem;margin-bottom:10px}
+.con-grid p,.con-grid a{color:#e3c4cf;font-size:.95rem;line-height:1.9;text-decoration:none}
+.con-grid a:hover{color:#fff}
+footer{background:#2c1b24;color:#b58fa0;text-align:center;padding:24px;font-size:.8rem}
+@media(max-width:840px){
+  .hero-grid,.book-grid{grid-template-columns:1fr}
+  .nav-links li:not(.keep){display:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="#top">Nail Art by Anna<span class="dot"> ✿</span></a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Nail Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="keep"><a class="btn" href="#book">Book Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">West Seattle · By Appointment</span>
+      <h1>Nails that are <span class="art">wearable art.</span></h1>
+      <p class="lead">Custom nail art, flawless hybrid gel and luxury pedicures — every set hand-crafted by Anna Nguyen in her West Seattle studio on California Ave.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#book">Book Your Set</a>
+        <a class="btn ghost" href="#gallery">See the Art</a>
+      </div>
+      <div class="proof"><span class="stars">★★★★★</span> <strong>5.0</strong> from 97 clients · "Best nails I've ever had!" — Lilly</div>
+    </div>
+    <div class="hero-art">
+      <!-- Brand illustration placeholder — replace with Anna's real nail photography -->
+      <svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Playful nail art illustration">
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbd0d9"/><stop offset="1" stop-color="#f4a88a"/></linearGradient></defs>
+        <rect width="420" height="420" rx="28" fill="url(#g1)"/>
+        <g transform="translate(60,90)">
+          <rect x="0" y="40" width="52" height="150" rx="26" fill="#fff"/><ellipse cx="26" cy="52" rx="22" ry="30" fill="#e8637c"/>
+          <rect x="62" y="15" width="52" height="175" rx="26" fill="#fff"/><ellipse cx="88" cy="30" rx="22" ry="30" fill="#b78bc9"/><circle cx="88" cy="26" r="6" fill="#fff"/>
+          <rect x="124" y="0" width="52" height="190" rx="26" fill="#fff"/><ellipse cx="150" cy="16" rx="22" ry="30" fill="#8fcbb6"/><path d="M138 12 l8 10 16-18" stroke="#fff" stroke-width="4" fill="none"/>
+          <rect x="186" y="15" width="52" height="175" rx="26" fill="#fff"/><ellipse cx="212" cy="30" rx="22" ry="30" fill="#f5b301"/><circle cx="204" cy="26" r="4" fill="#fff"/><circle cx="220" cy="34" r="4" fill="#fff"/>
+          <rect x="248" y="45" width="52" height="145" rx="26" fill="#fff"/><ellipse cx="274" cy="58" rx="22" ry="30" fill="#c8425e"/><path d="M264 52 q10 -12 20 0 q-10 14 -20 0" fill="#fff"/>
+        </g>
+        <text x="210" y="340" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#7a2f44">every set, a tiny canvas</text>
+        <text x="210" y="372" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#9c5468">West Seattle · California Ave SW</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="strip">✦ Custom Art · Hybrid Gel · Gel-X · Acrylic · Luxury Pedicures · Loyalty Program · Kid & Pet Friendly ✦</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>The Menu</h2>
+      <p>Transparent pricing, unhurried appointments, and art that lasts. Nail art is priced per design — bring your inspo pics!</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <span class="popular">Most Loved</span>
+        <div class="emoji">💅</div>
+        <h3>Hybrid Gel & Builder</h3>
+        <div class="svc-item"><span>Hybrid gel fill + shellac (short/natural)</span><span class="price">$55</span></div>
+        <div class="svc-item"><span>Hybrid gel services</span><span class="price">$55–70</span></div>
+        <div class="svc-item"><span>Gel builder</span><span class="price">$55–60</span></div>
+        <div class="svc-item"><span>Dipping powder</span><span class="price">$50–55</span></div>
+      </div>
+      <div class="svc-card">
+        <div class="emoji">✨</div>
+        <h3>Extensions</h3>
+        <div class="svc-item"><span>Gel-X full sets</span><span class="price">$55–80</span></div>
+        <div class="svc-item"><span>Acrylic sets & fills</span><span class="price">$50–85</span></div>
+        <div class="svc-item"><span>Shaping, length & repairs</span><span class="price">ask</span></div>
+      </div>
+      <div class="svc-card">
+        <div class="emoji">🎨</div>
+        <h3>Nail Art & Design</h3>
+        <div class="svc-item"><span>Nail art, up to 10 fingers</span><span class="price">$30+</span></div>
+        <div class="svc-item"><span>Accent designs</span><span class="price">$10+</span></div>
+        <div class="svc-item"><span>Chrome, french, hand-painted art</span><span class="price">varies</span></div>
+      </div>
+      <div class="svc-card">
+        <div class="emoji">🦶</div>
+        <h3>Manicures & Pedicures</h3>
+        <div class="svc-item"><span>Classic manicures</span><span class="price">$20–55</span></div>
+        <div class="svc-item"><span>Essential pedicure (40 min)</span><span class="price">$38</span></div>
+        <div class="svc-item"><span>Luxury pedicures</span><span class="price">up to $116</span></div>
+        <div class="svc-item"><span>Add-ons (masks, massage, more)</span><span class="price">$1–30</span></div>
+      </div>
+    </div>
+    <div class="perk" style="justify-content:center">
+      <span>✓ Free parking</span><span>✓ Wi-Fi</span><span>✓ Cards accepted</span><span>✓ Loyalty program</span><span>✓ Kids welcome</span><span>✓ Pet friendly</span>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Fresh off the table</h2>
+      <p>"Her talent continues to amaze me ✨" — Rachel</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal-tile"><svg viewBox="0 0 220 220"><rect width="220" height="220" fill="#fbd0d9"/><ellipse cx="110" cy="100" rx="34" ry="48" fill="#fff"/><ellipse cx="110" cy="78" rx="26" ry="30" fill="#e8637c"/><circle cx="102" cy="72" r="4" fill="#fff"/><text x="110" y="190" text-anchor="middle" font-family="Georgia" font-size="12" fill="#9c5468" font-style="italic">Client set photo</text></svg><figcaption>Cherry glaze french</figcaption></figure>
+      <figure class="gal-tile"><svg viewBox="0 0 220 220"><rect width="220" height="220" fill="#e9d9f2"/><ellipse cx="110" cy="100" rx="34" ry="48" fill="#fff"/><path d="M85 85 q25 -28 50 0 q-25 30 -50 0" fill="#b78bc9"/><text x="110" y="190" text-anchor="middle" font-family="Georgia" font-size="12" fill="#7a5a8c" font-style="italic">Client set photo</text></svg><figcaption>Lilac chrome swirl</figcaption></figure>
+      <figure class="gal-tile"><svg viewBox="0 0 220 220"><rect width="220" height="220" fill="#d8efe6"/><ellipse cx="110" cy="100" rx="34" ry="48" fill="#fff"/><circle cx="98" cy="82" r="6" fill="#8fcbb6"/><circle cx="120" cy="94" r="6" fill="#f5b301"/><circle cx="106" cy="110" r="6" fill="#e8637c"/><text x="110" y="190" text-anchor="middle" font-family="Georgia" font-size="12" fill="#3f7a66" font-style="italic">Client set photo</text></svg><figcaption>Confetti dot art</figcaption></figure>
+      <figure class="gal-tile"><svg viewBox="0 0 220 220"><rect width="220" height="220" fill="#fde8d8"/><ellipse cx="110" cy="100" rx="34" ry="48" fill="#fff"/><path d="M92 118 l36 -44 M92 92 l36 26" stroke="#f4a88a" stroke-width="5"/><text x="110" y="190" text-anchor="middle" font-family="Georgia" font-size="12" fill="#b06a44" font-style="italic">Client set photo</text></svg><figcaption>Peach abstract lines</figcaption></figure>
+      <figure class="gal-tile"><svg viewBox="0 0 220 220"><rect width="220" height="220" fill="#f9dde3"/><ellipse cx="110" cy="100" rx="34" ry="48" fill="#fff"/><path d="M96 80 q14 -16 28 0 q-14 18 -28 0" fill="#c8425e"/><path d="M96 108 q14 -16 28 0 q-14 18 -28 0" fill="#e8637c"/><text x="110" y="190" text-anchor="middle" font-family="Georgia" font-size="12" fill="#9c5468" font-style="italic">Client set photo</text></svg><figcaption>Valentine hearts set</figcaption></figure>
+      <figure class="gal-tile"><svg viewBox="0 0 220 220"><rect width="220" height="220" fill="#fff3c9"/><ellipse cx="110" cy="100" rx="34" ry="48" fill="#fff"/><path d="M110 70 l6 14 15 1 -11 10 3 15 -13 -8 -13 8 3 -15 -11 -10 15 -1z" fill="#f5b301"/><text x="110" y="190" text-anchor="middle" font-family="Georgia" font-size="12" fill="#a37c10" font-style="italic">Client set photo</text></svg><figcaption>Gold star accent</figcaption></figure>
+    </div>
+    <p class="gal-note">Placeholder tiles — the launch version pulls Anna's real client photos from her Booksy portfolio & Instagram @4yournail.</p>
+  </div>
+</section>
+
+<section id="reviews" style="background:var(--blush)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>97 five-star reviews (and counting)</h2>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Best nails I've ever had!"</blockquote><div class="rev-who">Lilly · Verified Booksy client</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Love my nails so much!! And I loved talking to her :)"</blockquote><div class="rev-who">Morgan · Verified Booksy client</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Her talent continues to amaze me ✨"</blockquote><div class="rev-who">Rachel · Verified Booksy client</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Anna is wonderful and does a fabulous job!"</blockquote><div class="rev-who">Caitlin · Verified Booksy client</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Anna does amazing work!"</blockquote><div class="rev-who">Kira · Verified Booksy client</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Anna is amazing!"</blockquote><div class="rev-who">Michelle · Verified Booksy client</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Book your appointment</h2>
+      <p>Grab a time instantly on Booksy, or send a request — Anna will confirm and chat design ideas with you.</p>
+    </div>
+    <div class="book-grid">
+      <div>
+        <ul class="steps">
+          <li><span class="n">1</span><span><strong>Pick your service</strong> — full set, fill, or pedi. Add nail art to anything.</span></li>
+          <li><span class="n">2</span><span><strong>Send your inspo</strong> — screenshots welcome; Anna loves a challenge.</span></li>
+          <li><span class="n">3</span><span><strong>Sit back</strong> — free parking, good conversation, and a set you'll photograph all week.</span></li>
+        </ul>
+        <a class="btn" href="https://booksy.com/en-us/551641_nail-art-by-anna_nail-salon_39211_seattle" target="_blank" rel="noopener">Book Instantly on Booksy →</a>
+        <p style="margin-top:16px;font-size:.9rem;color:#8a6b78">Loyalty program members earn toward free services — ask at your visit!</p>
+      </div>
+      <form class="book-card" onsubmit="sendBooking(event)">
+        <h3 style="font-size:1.35rem;color:var(--pink-deep)">Request an appointment</h3>
+        <label for="b-name">Your name</label>
+        <input id="b-name" required placeholder="Full name">
+        <label for="b-phone">Phone or email</label>
+        <input id="b-phone" required placeholder="(206) 555-0100 or you@email.com">
+        <label for="b-svc">Service</label>
+        <select id="b-svc">
+          <option>Hybrid gel fill + shellac — $55</option>
+          <option>Gel-X full set — $55–80</option>
+          <option>Acrylic set — $50–85</option>
+          <option>Manicure — $20–55</option>
+          <option>Pedicure — $38+</option>
+          <option>Full set + custom nail art</option>
+          <option>Not sure — help me pick!</option>
+        </select>
+        <label for="b-date">Preferred date & time</label>
+        <input id="b-date" placeholder="e.g. Saturday morning, July 19">
+        <label for="b-notes">Design ideas / notes</label>
+        <textarea id="b-notes" rows="3" placeholder="Describe your dream set…"></textarea>
+        <div style="margin-top:20px"><button class="btn" style="width:100%">Send Booking Request</button></div>
+        <p id="b-msg" style="display:none;margin-top:12px;color:var(--pink-deep);font-size:.9rem;font-weight:700">✓ Opening your email app with the request pre-filled…</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Find the studio</h2>
+    </div>
+    <div class="con-grid">
+      <div>
+        <h3>Studio</h3>
+        <p>Nail Art by Anna<br>2609 California Ave SW<br>Seattle, WA 98116 (West Seattle)</p>
+        <p><a href="https://maps.google.com/?q=2609+California+Ave+SW+Seattle+WA+98116" target="_blank" rel="noopener">Get directions →</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>By appointment<br>Live availability always on the booking calendar.</p>
+      </div>
+      <div>
+        <h3>Book & Connect</h3>
+        <p><a href="https://booksy.com/en-us/551641_nail-art-by-anna_nail-salon_39211_seattle" target="_blank" rel="noopener">Booksy — book online</a><br>
+        <a href="https://www.instagram.com/4yournail/" target="_blank" rel="noopener">Instagram @4yournail</a><br>
+        <a href="#book">Request form</a></p>
+      </div>
+      <div>
+        <h3>Good to know</h3>
+        <p>Free parking · Wi-Fi<br>Cards accepted<br>Kids & pets welcome</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Nail Art by Anna · West Seattle · Website concept by Jake — designed to turn Booksy browsers into regulars</footer>
+
+<script>
+function sendBooking(e){
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value;
+  const body=`New appointment request%0A%0AName: ${encodeURIComponent(v('b-name'))}%0AContact: ${encodeURIComponent(v('b-phone'))}%0AService: ${encodeURIComponent(v('b-svc'))}%0APreferred time: ${encodeURIComponent(v('b-date'))}%0ANotes: ${encodeURIComponent(v('b-notes'))}`;
+  document.getElementById('b-msg').style.display='block';
+  window.location.href=`mailto:hello@nailartbyanna.com?subject=Appointment Request — ${encodeURIComponent(v('b-name'))}&body=${body}`;
+}
+</script>
+</body>
+</html>

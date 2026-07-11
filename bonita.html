@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bonita Studio & Academy — Brows, Permanent Makeup & PMU Training | Renton, WA</title>
+<meta name="description" content="Renton's 5-star brow & permanent makeup studio. Microblading, ombré powder brows, lip blush & certified PMU courses by Bertha. Se habla español. Book today.">
+<style>
+:root{
+  --terra:#b45a38; --terra-deep:#8f3f22; --sand:#f6ede4; --cream:#fffaf4;
+  --cocoa:#3d2b22; --gold:#d29a5c; --line:#eddccb; --leaf:#7d8b6a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins','Segoe UI',system-ui,-apple-system,sans-serif;color:var(--cocoa);background:var(--cream);line-height:1.65;font-size:15.5px}
+h1,h2,h3{font-family:'DM Serif Display','Playfair Display',Georgia,serif;font-weight:400}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:rgba(255,250,244,.96);backdrop-filter:blur(8px);z-index:100;border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1100px;margin:0 auto}
+.logo{font-family:Georgia,serif;font-size:1.3rem;color:var(--terra-deep);text-decoration:none}
+.logo span{color:var(--gold);font-style:italic}
+.nav-links{display:flex;gap:24px;align-items:center;list-style:none}
+.nav-links a{text-decoration:none;color:var(--cocoa);font-size:.84rem;font-weight:600}
+.nav-links a:hover{color:var(--terra)}
+.btn{display:inline-block;background:var(--terra);color:#fff!important;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.88rem;border:none;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--terra-deep);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--terra)!important;border:2px solid var(--terra)}
+.btn.ghost:hover{background:var(--terra);color:#fff!important}
+.btn.gold{background:var(--gold)}
+.btn.gold:hover{background:#b8813f}
+/* HERO */
+header.hero{background:linear-gradient(155deg,var(--sand) 0%,var(--cream) 55%,#f9e9d8 100%);padding:86px 0 70px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.kicker{display:inline-block;background:#fff;border:1.5px solid var(--gold);color:var(--terra-deep);font-weight:700;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;padding:7px 16px;border-radius:30px;margin-bottom:20px}
+.hero h1{font-size:clamp(2.4rem,5.2vw,3.8rem);line-height:1.08;margin-bottom:20px}
+.hero h1 em{color:var(--terra)}
+.hero p.lead{color:#6b5749;max-width:46ch;margin-bottom:30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.stars{color:var(--gold);letter-spacing:3px}
+.proof{margin-top:30px;font-size:.9rem;color:#8a7361}
+.hero-art svg{width:100%;height:auto;display:block;border-radius:24px;box-shadow:0 30px 60px -25px rgba(143,63,34,.4)}
+.lang-note{margin-top:14px;font-size:.85rem;color:var(--leaf);font-weight:600}
+section{padding:78px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 48px}
+.sec-head h2{font-size:clamp(1.9rem,3.5vw,2.7rem);margin-bottom:12px}
+.sec-head p{color:#8a7361}
+/* SERVICES */
+#services{background:var(--sand)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.svc-card{background:#fff;border-radius:18px;padding:30px;border:1px solid var(--line);transition:.25s}
+.svc-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(143,63,34,.3)}
+.svc-card h3{font-size:1.4rem;color:var(--terra-deep);margin-bottom:4px}
+.svc-card .tagline{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:16px}
+.svc-item{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.92rem}
+.svc-item:last-child{border-bottom:none}
+.svc-item .price{white-space:nowrap;font-weight:700;color:var(--terra)}
+.svc-item .dur{display:block;font-size:.76rem;color:#a98f7a}
+/* ACADEMY */
+#academy{background:var(--cocoa);color:#f3e8dc}
+#academy .sec-head h2{color:#fff}
+#academy .sec-head p{color:#c9b39f}
+.aca-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.aca-card{background:#4c372b;border-radius:18px;padding:36px;border:1px solid #5d4435}
+.aca-card h3{color:var(--gold);font-size:1.5rem;margin-bottom:10px}
+.aca-card .price{font-size:2rem;font-family:Georgia,serif;color:#fff;margin:14px 0 6px}
+.aca-card .price small{font-size:.85rem;color:#c9b39f;font-family:Poppins,sans-serif}
+.aca-card ul{list-style:none;margin:18px 0 24px}
+.aca-card li{padding:7px 0;font-size:.92rem;border-bottom:1px dashed #5d4435}
+.aca-card li::before{content:"✓  ";color:var(--gold);font-weight:700}
+/* GALLERY */
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.gal-tile{border-radius:16px;overflow:hidden;position:relative;aspect-ratio:1}
+.gal-tile svg{width:100%;height:100%;display:block}
+.gal-tile figcaption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(61,43,34,.85));color:#fff;padding:24px 14px 12px;font-size:.82rem;font-weight:600}
+.gal-note{text-align:center;font-size:.84rem;color:#a98f7a;margin-top:16px;font-style:italic}
+/* REVIEWS */
+#reviews{background:var(--sand)}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.rev-card{background:#fff;border-radius:18px;padding:28px;border:1px solid var(--line)}
+.rev-card blockquote{font-family:Georgia,serif;font-style:italic;font-size:1.05rem;line-height:1.55;margin:12px 0;color:#54402f}
+.rev-card .trans{font-size:.82rem;color:#a98f7a;margin-bottom:10px}
+.rev-who{font-size:.8rem;letter-spacing:.06em;color:#a98f7a;font-weight:700;text-transform:uppercase}
+/* BOOK */
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.book-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:36px;box-shadow:0 24px 55px -30px rgba(143,63,34,.4)}
+label{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#a98f7a;font-weight:700;margin:16px 0 6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--cream);font-family:inherit;font-size:.93rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--terra);border-color:transparent}
+.steps{list-style:none;margin:22px 0}
+.steps li{display:flex;gap:14px;margin-bottom:16px;font-size:.93rem}
+.steps .n{background:var(--terra);color:#fff;min-width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem}
+/* CONTACT */
+#contact{background:var(--cocoa);color:#f3e8dc}
+#contact h2{color:#fff}
+.con-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px}
+.con-grid h3{color:var(--gold);font-size:1.2rem;margin-bottom:10px}
+.con-grid p,.con-grid a{color:#d8c3ae;font-size:.93rem;line-height:1.95;text-decoration:none}
+.con-grid a:hover{color:#fff}
+footer{background:#2e2019;color:#a98f7a;text-align:center;padding:26px;font-size:.78rem}
+@media(max-width:840px){
+  .hero-grid,.book-grid,.aca-grid{grid-template-columns:1fr}
+  .nav-links li:not(.keep){display:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="#top">Bonita <span>Studio & Academy</span></a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#academy">Academy</a></li>
+      <li><a href="#gallery">Results</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="keep"><a class="btn" href="#book">Book Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Brows · Permanent Makeup · PMU Academy — Renton, WA</span>
+      <h1>Wake up with <em>perfect brows.</em></h1>
+      <p class="lead">Bonita Studio & Academy is where the Eastside comes for microblading, ombré powder brows, lip blush and lash-line enhancement — and where the next generation of PMU artists earns their certification.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#book">Book an Appointment</a>
+        <a class="btn gold" href="#academy">Explore Courses</a>
+      </div>
+      <div class="proof"><span class="stars">★★★★★</span> <strong>5.0</strong> · 31 verified reviews · Trained & led by Bertha</div>
+      <div class="lang-note">Hablamos español — consultas y cursos disponibles en español e inglés.</div>
+    </div>
+    <div class="hero-art">
+      <!-- Brand illustration placeholder — replace with studio photography -->
+      <svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brow artistry illustration">
+        <defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eec9a8"/><stop offset="1" stop-color="#c97a50"/></linearGradient></defs>
+        <rect width="420" height="420" rx="24" fill="url(#tg)"/>
+        <circle cx="210" cy="185" r="105" fill="#fffaf4" opacity=".92"/>
+        <path d="M135 160 q40 -26 80 -10" stroke="#3d2b22" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M245 150 q40 -14 62 6" stroke="#3d2b22" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <ellipse cx="180" cy="200" rx="14" ry="8" fill="#3d2b22"/>
+        <ellipse cx="268" cy="196" rx="14" ry="8" fill="#3d2b22"/>
+        <path d="M205 255 q18 12 36 0" stroke="#b45a38" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <text x="210" y="345" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-style="italic" fill="#6d3d24">brows that frame your day</text>
+        <text x="210" y="374" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#8f5c3d" letter-spacing="2">RENTON · WASHINGTON</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Studio Services</h2>
+      <p>Semi-permanent perfection, tailored to your face — every treatment includes mapping, consultation and aftercare guidance.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <h3>Permanent Brows</h3>
+        <div class="tagline">Microblading & Powder</div>
+        <div class="svc-item"><span>Microblading<span class="dur">3h · hair-stroke realism</span></span><span class="price">from $350</span></div>
+        <div class="svc-item"><span>Ombré powder brows<span class="dur">3h · soft makeup finish</span></span><span class="price">from $350</span></div>
+        <div class="svc-item"><span>Microshading<span class="dur">2h 30min</span></span><span class="price">$350</span></div>
+        <div class="svc-item"><span>Hybrid / combo brows<span class="dur">2h 30min–2h 50min</span></span><span class="price">from $350</span></div>
+        <div class="svc-item"><span>30-day retouch<span class="dur">1h 40min</span></span><span class="price">$150</span></div>
+        <div class="svc-item"><span>Annual touch-up<span class="dur">2h 30min</span></span><span class="price">$250</span></div>
+        <div class="svc-item"><span>Color correction & brow design<span class="dur">3h</span></span><span class="price">$350–450</span></div>
+        <div class="svc-item"><span>Saline brow removal<span class="dur">1h 30min</span></span><span class="price">$150</span></div>
+      </div>
+      <div class="svc-card">
+        <h3>Brow & Face Styling</h3>
+        <div class="tagline">No-commitment beauty</div>
+        <div class="svc-item"><span>Brow lamination<span class="dur">1h</span></span><span class="price">$100</span></div>
+        <div class="svc-item"><span>Henna brows<span class="dur">1h 15min</span></span><span class="price">$120</span></div>
+        <div class="svc-item"><span>Brow tint<span class="dur">20min</span></span><span class="price">$120</span></div>
+        <div class="svc-item"><span>Eyebrow shaping<span class="dur">30min</span></span><span class="price">$20</span></div>
+      </div>
+      <div class="svc-card">
+        <h3>Permanent Makeup & Skin</h3>
+        <div class="tagline">Eyes, lips & glow</div>
+        <div class="svc-item"><span>Lip blushing<span class="dur">2h 40min</span></span><span class="price">$350</span></div>
+        <div class="svc-item"><span>Permanent eyeliner<span class="dur">2h 30min</span></span><span class="price">$350</span></div>
+        <div class="svc-item"><span>Facial<span class="dur">1h</span></span><span class="price">$120</span></div>
+        <div class="svc-item"><span>BB Glow<span class="dur">1h</span></span><span class="price">$150</span></div>
+        <div class="svc-item"><span>Body contouring<span class="dur">1h</span></span><span class="price">$150</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="academy">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>The Academy</h2>
+      <p>Learn PMU from a working artist. Small cohorts, hands-on practice, and mentorship that continues after certification. Courses taught in English & Spanish.</p>
+    </div>
+    <div class="aca-grid">
+      <div class="aca-card">
+        <h3>Microblading Certification</h3>
+        <div class="price">$2,000 <small>· ~24 hours of training</small></div>
+        <ul>
+          <li>Brow mapping, symmetry & face-shape theory</li>
+          <li>Hair-stroke pattern technique on practice skin & live models</li>
+          <li>Sanitation, safety & Washington licensing guidance</li>
+          <li>Starter kit + certificate of completion</li>
+          <li>Ongoing mentorship from Bertha after the course</li>
+        </ul>
+        <a class="btn gold" href="#book">Ask About the Next Cohort</a>
+      </div>
+      <div class="aca-card">
+        <h3>Ombré Powder Certification</h3>
+        <div class="price">$2,000 <small>· ~24 hours of training</small></div>
+        <ul>
+          <li>Machine technique: pixelation, layering & gradients</li>
+          <li>Color theory & pigment selection for all skin tones</li>
+          <li>Client consultation & aftercare protocols</li>
+          <li>Starter kit + certificate of completion</li>
+          <li>Portfolio-building session for your first clients</li>
+        </ul>
+        <a class="btn gold" href="#book">Ask About the Next Cohort</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Healed results</h2>
+      <p>"Bertha corrected the shape and color — 100% recommended." — María</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal-tile"><svg viewBox="0 0 230 230"><rect width="230" height="230" fill="#eec9a8"/><path d="M55 115 q45 -30 90 -10" stroke="#3d2b22" stroke-width="9" fill="none" stroke-linecap="round"/><text x="115" y="195" text-anchor="middle" font-family="Georgia" font-size="12" font-style="italic" fill="#8f5c3d">Before/after photo</text></svg><figcaption>Microblading, healed 6 wks</figcaption></figure>
+      <figure class="gal-tile"><svg viewBox="0 0 230 230"><rect width="230" height="230" fill="#e3b28c"/><path d="M55 120 q45 -34 92 -12" stroke="#3d2b22" stroke-width="13" fill="none" stroke-linecap="round" opacity=".75"/><text x="115" y="195" text-anchor="middle" font-family="Georgia" font-size="12" font-style="italic" fill="#7a4a2c">Before/after photo</text></svg><figcaption>Ombré powder brows</figcaption></figure>
+      <figure class="gal-tile"><svg viewBox="0 0 230 230"><rect width="230" height="230" fill="#f2d5ba"/><path d="M85 130 q30 18 60 0" stroke="#b45a38" stroke-width="10" fill="none" stroke-linecap="round"/><text x="115" y="195" text-anchor="middle" font-family="Georgia" font-size="12" font-style="italic" fill="#8f5c3d">Client photo</text></svg><figcaption>Lip blush, healed</figcaption></figure>
+      <figure class="gal-tile"><svg viewBox="0 0 230 230"><rect width="230" height="230" fill="#e8bd97"/><circle cx="115" cy="100" r="40" fill="#fffaf4"/><path d="M92 92 q23 -16 46 -4" stroke="#3d2b22" stroke-width="6" fill="none" stroke-linecap="round"/><text x="115" y="195" text-anchor="middle" font-family="Georgia" font-size="12" font-style="italic" fill="#7a4a2c">Academy photo</text></svg><figcaption>Students in training</figcaption></figure>
+    </div>
+    <p class="gal-note">Placeholder tiles — launch version uses Bonita's real healed-results photos from Booksy, Facebook & TikTok.</p>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Clientas felices. Happy clients.</h2>
+      <p>5.0 stars across 31 verified reviews</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Bertha logró corregir la forma y el color… 100% les recomiendo."</blockquote><div class="trans">"Bertha corrected the shape and color… I recommend them 100%."</div><div class="rev-who">María</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Me encantó el trabajo, la dedicación, paciencia, y la atención que recibí."</blockquote><div class="trans">"I loved the work, the dedication, patience, and attention I received."</div><div class="rev-who">Rosa</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Una atención de primera y muy buen trabajo. Berta es súper cuidadosa."</blockquote><div class="trans">"First-class attention and great work. Bertha is super careful."</div><div class="rev-who">Giovanna</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Se aseguraron que mi ceja quedara simétrica con mi cara."</blockquote><div class="trans">"They made sure my brows were symmetric with my face."</div><div class="rev-who">Cristina</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Bertha la mejor, muy profesional en su trabajo. Súper recomendada."</blockquote><div class="trans">"Bertha is the best, very professional. Highly recommended."</div><div class="rev-who">Mariabell</div></div>
+      <div class="rev-card"><span class="stars">★★★★★</span><blockquote>"Bertha la mejor maestra, ¡excelente trabajo de todas las chicas!"</blockquote><div class="trans">"Bertha is the best instructor — excellent work from all the students!"</div><div class="rev-who">Faby · Academy student</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Book your appointment</h2>
+      <p>Reserve online in seconds, or send a request — for services or Academy enrollment.</p>
+    </div>
+    <div class="book-grid">
+      <div>
+        <ul class="steps">
+          <li><span class="n">1</span><span><strong>Choose service or course</strong> — new to PMU? Book a brow consultation and Bertha will recommend the right technique.</span></li>
+          <li><span class="n">2</span><span><strong>Pick your time</strong> — brow appointments run 2.5–3 hours; plan a relaxed visit.</span></li>
+          <li><span class="n">3</span><span><strong>Heal & glow</strong> — you'll leave with full aftercare instructions and your 30-day retouch scheduled.</span></li>
+        </ul>
+        <a class="btn" href="https://booksy.com/en-us/1560901_bonita-studio-academy_brows-lashes_39208_renton" target="_blank" rel="noopener">Book Instantly on Booksy →</a>
+        <p style="margin-top:16px;font-size:.88rem;color:#8a7361">Academy inquiries: use the form and mention which course — you'll get cohort dates and a syllabus.</p>
+      </div>
+      <form class="book-card" onsubmit="sendBooking(event)">
+        <h3 style="font-size:1.35rem;color:var(--terra-deep)">Request appointment / course info</h3>
+        <label for="b-name">Your name</label>
+        <input id="b-name" required placeholder="Full name">
+        <label for="b-phone">Phone or email</label>
+        <input id="b-phone" required placeholder="(425) 555-0100 or you@email.com">
+        <label for="b-svc">Service or course</label>
+        <select id="b-svc">
+          <option>Microblading — from $350</option>
+          <option>Ombré powder brows — from $350</option>
+          <option>Hybrid / combo brows — from $350</option>
+          <option>Lip blushing — $350</option>
+          <option>Permanent eyeliner — $350</option>
+          <option>Brow lamination — $100</option>
+          <option>30-day retouch — $150</option>
+          <option>Academy: Microblading course — $2,000</option>
+          <option>Academy: Ombré powder course — $2,000</option>
+          <option>Consultation — help me choose</option>
+        </select>
+        <label for="b-date">Preferred date & time</label>
+        <input id="b-date" placeholder="e.g. Saturday morning, July 19">
+        <label for="b-notes">Notes (English o español)</label>
+        <textarea id="b-notes" rows="3" placeholder="Previous PMU? Brow goals? Course questions?"></textarea>
+        <div style="margin-top:22px"><button class="btn" style="width:100%">Send Request</button></div>
+        <p id="b-msg" style="display:none;margin-top:12px;color:var(--terra-deep);font-size:.88rem;font-weight:600">✓ Opening your email app with the request pre-filled…</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Visit the studio</h2>
+    </div>
+    <div class="con-grid">
+      <div>
+        <h3>Studio</h3>
+        <p>Bonita Studio & Academy<br>326 Union Ave NE, Ste 12<br>Renton, WA 98059</p>
+        <p><a href="https://maps.google.com/?q=326+Union+Ave+NE+Ste+12+Renton+WA+98059" target="_blank" rel="noopener">Get directions →</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>By appointment<br>Live availability on the booking calendar</p>
+      </div>
+      <div>
+        <h3>Book & Connect</h3>
+        <p><a href="https://booksy.com/en-us/1560901_bonita-studio-academy_brows-lashes_39208_renton" target="_blank" rel="noopener">Booksy — book online</a><br>
+        <a href="https://www.facebook.com/BonitastudioAcademy/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@bonitastudioacademy" target="_blank" rel="noopener">TikTok</a><br>
+        <a href="#book">Request form</a></p>
+      </div>
+      <div>
+        <h3>Good to know</h3>
+        <p>Se habla español<br>Licensed & certified PMU studio<br>Easy parking at Union Ave plaza</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Bonita Studio & Academy · Renton, WA · Website concept by Jake</footer>
+
+<script>
+function sendBooking(e){
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value;
+  const body=`New request%0A%0AName: ${encodeURIComponent(v('b-name'))}%0AContact: ${encodeURIComponent(v('b-phone'))}%0AService/Course: ${encodeURIComponent(v('b-svc'))}%0APreferred time: ${encodeURIComponent(v('b-date'))}%0ANotes: ${encodeURIComponent(v('b-notes'))}`;
+  document.getElementById('b-msg').style.display='block';
+  window.location.href=`mailto:hello@bonitastudioacademy.com?subject=Request — ${encodeURIComponent(v('b-name'))}&body=${body}`;
+}
+</script>
+</body>
+</html>
